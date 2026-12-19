@@ -3,7 +3,7 @@
 A small Java bank-account core: integer-cents balances (never floating
 point), deposit/withdraw/transfer with overdraft protection, atomic
 transfers (validate before mutating either account), and a readable
-per-account transaction log with statements. No dependencies — JDK 17+.
+per-account transaction log with statements. No dependencies, JDK 17+.
 
 ## Build, test, run
 
@@ -25,4 +25,4 @@ Statement for Alice
 
 ## License
 
-MIT — see LICENSE.
+MIT, see LICENSE.

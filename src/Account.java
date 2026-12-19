@@ -3,7 +3,7 @@ import java.util.List;
 
 /**
  * A bank account with an immutable transaction log.
- * Money is handled as integer cents (long) — never floating point.
+ * Money is handled as integer cents (long), never floating point.
  */
 public class Account {
 
